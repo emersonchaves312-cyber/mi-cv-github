@@ -1,0 +1,8 @@
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="640" rx="24" fill="#E9F3FF"/>
+  <circle cx="320" cy="240" r="104" fill="#175A9C"/>
+  <path d="M144 558C160 449 231 386 320 386C409 386 480 449 496 558H144Z" fill="#0F2742"/>
+  <circle cx="320" cy="240" r="66" fill="#D9ECFF"/>
+  <path d="M219 505C249 469 281 452 320 452C359 452 391 469 421 505" stroke="#D9ECFF" stroke-width="22" stroke-linecap="round"/>
+  <text x="320" y="600" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#175A9C">Foto de perfil</text>
+</svg>
